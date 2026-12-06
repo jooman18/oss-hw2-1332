@@ -1,3 +1,3 @@
 project: oss-hw2-1332
 owner: leejooman
-status: draft
+status: feature-1332
