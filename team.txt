@@ -1,3 +1,3 @@
 project: oss-hw2-1332
 owner: leejooman
-status: main-leejooman
+status: merged-1332 by leejooman
